@@ -9,7 +9,7 @@
 <h1 align="center">🎬 SeatPeekr</h1>
 
 <p align="center">
-  <strong>Pick your seat. Preview your view.</strong>
+  <strong>Peek before you pick.</strong>
 </p>
 
 <p align="center">

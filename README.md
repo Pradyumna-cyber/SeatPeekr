@@ -1,10 +1,30 @@
-# 🎬 SeatPeekr
+<p align="center">
+  <img 
+    width="220" 
+    alt="SeatPeekr Logo" 
+    src="https://github.com/user-attachments/assets/31dc1b7f-6e3b-47b8-b945-51e1b8752c32"
+  />
+</p>
+
+<h1 align="center">🎬 SeatPeekr</h1>
+
+<p align="center">
+  <strong>Pick your seat. Preview your view.</strong>
+</p>
+
+<p align="center">
+  Preview the view from your cinema seat before booking your ticket.
+</p>
+
+---
+
+## 🎬 What is SeatPeekr?
 
 SeatPeekr helps you **preview the view from your cinema seat before booking your ticket**.
 
 Instead of choosing a seat only from the traditional 2D seat map, SeatPeekr gives you a visual idea of how the movie screen may look from the selected seat.
 
-It can help you understand things like:
+It can help you understand:
 
 - How far your seat is from the screen
 - Whether you are sitting too close or too far
@@ -44,14 +64,10 @@ Once SeatPeekr is installed:
    - Movie
    - Theatre
    - Show time
-
 3. Continue to the **seat selection page**.
-
 4. Select the seat you are interested in.
-
 5. Open **SeatPeekr**.
-
-6. SeatPeekr detects the seating layout and generates a visual preview showing approximately how the cinema screen would appear from that seat.
+6. SeatPeekr detects the seating layout and generates an estimated visual preview of how the cinema screen may appear from that seat.
 
 You can then select different seats and compare their views before finalizing your booking.
 
@@ -67,7 +83,7 @@ and
 
 **Row H – Seat 8**
 
-Instead of guessing which seat will give you the better experience, SeatPeekr lets you preview both seating positions.
+Instead of guessing which seat may give you the better experience, SeatPeekr lets you preview both seating positions.
 
 You can compare:
 
@@ -76,7 +92,7 @@ You can compare:
 - Viewing angle
 - Seat position inside the auditorium
 
-and then choose the seat you prefer.
+Then choose the seat you prefer.
 
 ---
 
@@ -84,9 +100,9 @@ and then choose the seat you prefer.
 
 Cinema booking websites normally show only a **top-down seat map**.
 
-But that doesn't tell you what the screen will actually look like when you sit there.
+That tells you where the seat is, but not what the screen may actually look like when you sit there.
 
-SeatPeekr tries to bridge that gap by turning the seat map into a more intuitive **View From Your Seat experience**.
+SeatPeekr bridges that gap by turning the seating layout into a more intuitive **View From Your Seat** experience.
 
 ---
 
@@ -94,7 +110,7 @@ SeatPeekr tries to bridge that gap by turning the seat map into a more intuitive
 
 SeatPeekr provides an **estimated visual preview** based on the available auditorium and seating-layout information.
 
-The actual view inside the theatre may vary depending on factors such as:
+The actual view inside the theatre may vary depending on:
 
 - Screen dimensions
 - Auditorium size
@@ -102,10 +118,10 @@ The actual view inside the theatre may vary depending on factors such as:
 - Seat spacing
 - Theatre architecture
 
-SeatPeekr is designed to help you make a more informed seat selection, rather than guarantee the exact physical view.
+SeatPeekr is designed to help you make a more informed seat selection rather than guarantee the exact physical view.
 
 ---
 
-## 🎬 Pick Your Seat. Preview Your View. Enjoy the Movie.
-
-**SeatPeekr**
+<p align="center">
+  <strong>🎬 Pick Your Seat. Preview Your View. Enjoy the Movie.</strong>
+</p>

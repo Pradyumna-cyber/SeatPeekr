@@ -1,11 +1,12 @@
 {
-  "name": "seat-view-extension",
+  "name": "seatpeekr",
   "version": "0.1.0",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "vite build --watch",
-    "build": "tsc --noEmit && vite build"
+    "build": "tsc --noEmit && vite build",
+    "release": "npm run build && cd dist && zip -r ../seatpeekr-v${npm_package_version}.zip . -x '*.DS_Store'"
   },
   "dependencies": {
     "@vitejs/plugin-react": "latest",

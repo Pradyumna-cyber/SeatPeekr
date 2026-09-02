@@ -2,7 +2,7 @@
   <img 
     width="220" 
     alt="SeatPeekr Logo" 
-    src="https://github.com/user-attachments/assets/31dc1b7f-6e3b-47b8-b945-51e1b8752c32"
+    src="branding/seatpeekr-logo-master.png"
   />
 </p>
 
@@ -49,7 +49,7 @@ If you are installing it manually in Chrome:
 
 3. Enable **Developer Mode** from the top-right corner.
 4. Click **Load unpacked**.
-5. Select the downloaded SeatPeekr folder.
+5. Select the generated `dist` folder.
 
 SeatPeekr will now appear in your browser extensions.
 

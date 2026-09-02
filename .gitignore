@@ -1,0 +1,5 @@
+.DS_Store
+node_modules/
+dist/
+seatpeekr-v*.zip
+seatpeekr-v*/
